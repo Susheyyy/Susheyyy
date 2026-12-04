@@ -27,17 +27,11 @@
 
 ### Explore My Work <hr/>
 
-<p align="center">
-  <a href="https://github.com/Susheyyy/SecuLink"><img src="https://img.shields.io/badge/01-SECULINK-E4CE9A?style=for-the-badge&labelColor=11152B" alt="SecuLink"></a>
-  <a href="https://github.com/Susheyyy/Ask-PDF"><img src="https://img.shields.io/badge/02-ASKPDF-A7B5EA?style=for-the-badge&labelColor=11152B" alt="AskPDF"></a>
-  <a href="https://github.com/Susheyyy/PhantomPkg"><img src="https://img.shields.io/badge/03-PHANTOMPKG-F2E6CF?style=for-the-badge&labelColor=11152B" alt="PhantomPkg"></a>
-</p>
+<a href="https://github.com/Susheyyy/SecuLink"><img src="https://img.shields.io/badge/01-SECULINK-E4CE9A?style=for-the-badge&labelColor=11152B" alt="SecuLink"></a> SecuLink - full-stack web application that provides a secure, expiring file sharing platform.
 
-<p align="center">
-  <sub><b>SecuLink</b>: a full-stack web app for secure, expiring file sharing.</sub><br>
-  <sub><b>AskPDF</b>: a local, privacy-first RAG system that answers natural language questions about your uploaded PDFs.</sub><br>
-  <sub><b>PhantomPkg</b>: an IDE security tool that catches AI-hallucinated and typosquatted dependencies before they can be installed or run.</sub>
-</p>
+<a href="https://github.com/Susheyyy/Ask-PDF"><img src="https://img.shields.io/badge/02-ASKPDF-A7B5EA?style=for-the-badge&labelColor=11152B" alt="AskPDF"></a> AskPDF - local, privacy-first Retrieval-Augmented Generation (RAG) system that lets you upload PDF documents and ask natural language questions about their contents.
+
+<a href="https://github.com/Susheyyy/PhantomPkg"><img src="https://img.shields.io/badge/03-PHANTOMPKG-F2E6CF?style=for-the-badge&labelColor=11152B" alt="PhantomPkg"></a> PhantomPkg - security tool that detects AI-hallucinated and typosquatted dependencies directly within the IDE before they can be executed or installed.
 
 ### GitHub Activity
 
