@@ -24,10 +24,9 @@
 
 ### GitHub Activity
 
-<div align="center">
-  <img height="495" src="https://github-stats-extended.vercel.app/api?username=susheyyy&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" alt="GitHub Stats"/>
-<br/>
-</div>
+<p align="center">
+  <a href="https://github.com/Susheyyy?tab=repositories"><img width="495" src="https://github-stats-extended.vercel.app/api?username=susheyyy&amp;show_icons=true&amp;hide_border=true&amp;bg_color=11152B&amp;title_color=E4CE9A&amp;text_color=F2E6CF&amp;icon_color=A7B5EA" alt="Sushmita Das’s GitHub stats"></a>
+</p>
 
 <div align="center">
 
