@@ -27,9 +27,17 @@
 
 ### Explore My Work <hr/>
 
-- **[Astro Portfolio](https://susheyyy.github.io/Portfolio/)**: My personal site, with a terminal you can type commands into.
-- **[Project Two]([link])**: [one-line description]
-- **[Project Three]([link])**: [one-line description]
+<p align="center">
+  <a href="https://github.com/Susheyyy/SecuLink"><img src="https://img.shields.io/badge/01-SECULINK-E4CE9A?style=for-the-badge&labelColor=11152B" alt="SecuLink"></a>
+  <a href="https://github.com/Susheyyy/Ask-PDF"><img src="https://img.shields.io/badge/02-ASKPDF-A7B5EA?style=for-the-badge&labelColor=11152B" alt="AskPDF"></a>
+  <a href="https://github.com/Susheyyy/PhantomPkg"><img src="https://img.shields.io/badge/03-PHANTOMPKG-F2E6CF?style=for-the-badge&labelColor=11152B" alt="PhantomPkg"></a>
+</p>
+
+<p align="center">
+  <sub><b>SecuLink</b>: a full-stack web app for secure, expiring file sharing.</sub><br>
+  <sub><b>AskPDF</b>: a local, privacy-first RAG system that answers natural language questions about your uploaded PDFs.</sub><br>
+  <sub><b>PhantomPkg</b>: an IDE security tool that catches AI-hallucinated and typosquatted dependencies before they can be installed or run.</sub>
+</p>
 
 ### GitHub Activity
 
